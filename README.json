@@ -109,7 +109,7 @@
                 "open_issues": 7,
                 "owner": "ben-marshall",
                 "repo": "awesome-open-hardware-verification",
-                "stars": 639,
+                "stars": 640,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -277,11 +277,11 @@
                         "id": 271929004,
                         "language": "Scala",
                         "license": "MulanPSL-2.0",
-                        "last_commit": "2026-11-27T11:05:55Z",
-                        "open_issues": 417,
+                        "last_commit": "2026-11-28T16:55:06Z",
+                        "open_issues": 422,
                         "owner": "OpenXiangShan",
                         "repo": "XiangShan",
-                        "stars": 7438,
+                        "stars": 7439,
                         "topics": [
                           "chisel",
                           "microarchitecture",
@@ -303,10 +303,10 @@
                         "language": "TeX",
                         "license": "CC-BY-4.0",
                         "last_commit": "2026-11-27T17:27:39Z",
-                        "open_issues": 213,
+                        "open_issues": 218,
                         "owner": "riscv",
                         "repo": "riscv-isa-manual",
-                        "stars": 4901,
+                        "stars": 4904,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T02:11:51.893Z"
@@ -327,7 +327,7 @@
                         "open_issues": 86,
                         "owner": "YosysHQ",
                         "repo": "picorv32",
-                        "stars": 4402,
+                        "stars": 4401,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T02:11:51.893Z"
@@ -375,10 +375,10 @@
                         "language": "Assembly",
                         "license": "NOASSERTION",
                         "last_commit": "2026-11-27T18:33:15Z",
-                        "open_issues": 351,
+                        "open_issues": 353,
                         "owner": "openhwfoundation",
                         "repo": "cva6",
-                        "stars": 3215,
+                        "stars": 3218,
                         "topics": [
                           "ariane",
                           "asic",
@@ -559,7 +559,7 @@
                         "open_issues": 89,
                         "owner": "jbush001",
                         "repo": "NyuziProcessor",
-                        "stars": 2238,
+                        "stars": 2239,
                         "topics": [
                           "fpga",
                           "gpu",
@@ -842,7 +842,7 @@
                     "open_issues": 3,
                     "owner": "LeiWang1999",
                     "repo": "FPGA",
-                    "stars": 5889,
+                    "stars": 5893,
                     "topics": [
                       "fpga",
                       "pynq",
@@ -913,11 +913,11 @@
                 "id": 16267,
                 "language": "Verilog",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-25T09:05:15Z",
-                "open_issues": 233,
+                "last_commit": "2026-11-28T20:20:21Z",
+                "open_issues": 238,
                 "owner": "steveicarus",
                 "repo": "iverilog",
-                "stars": 3760,
+                "stars": 3762,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:11:51.893Z"
@@ -934,11 +934,11 @@
                 "id": 218110222,
                 "language": "Verilog",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T22:08:26Z",
-                "open_issues": 281,
+                "last_commit": "2026-11-28T18:44:39Z",
+                "open_issues": 279,
                 "owner": "The-OpenROAD-Project",
                 "repo": "OpenROAD",
-                "stars": 3328,
+                "stars": 3333,
                 "topics": [
                   "cpp",
                   "def",
@@ -971,7 +971,7 @@
                 "open_issues": 7,
                 "owner": "ben-marshall",
                 "repo": "awesome-open-hardware-verification",
-                "stars": 639,
+                "stars": 640,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1003,7 +1003,7 @@
                 "open_issues": 0,
                 "owner": "microdynamics-cpu",
                 "repo": "tree-core-ide",
-                "stars": 112,
+                "stars": 113,
                 "topics": [
                   "chisel3",
                   "ide",
@@ -1028,7 +1028,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:59:04.181Z",
+    "last_updated": "2026-11-29T00:38:25.489Z",
     "original_repository_info": {
       "archived": false,
       "description": "The journey of designing an ASIC (application specific integrated circuit) is long and involves a number of major steps – moving from a concept to specification to tape-outs. Although the end product is typically quite small (measured in nanometers), this long journey is interesting and filled with many engineering challenges.",
