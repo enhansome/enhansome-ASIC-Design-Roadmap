@@ -277,11 +277,11 @@
                         "id": 271929004,
                         "language": "Scala",
                         "license": "MulanPSL-2.0",
-                        "last_commit": "2026-11-29T19:08:13Z",
-                        "open_issues": 425,
+                        "last_commit": "2026-12-01T08:39:53Z",
+                        "open_issues": 435,
                         "owner": "OpenXiangShan",
                         "repo": "XiangShan",
-                        "stars": 7440,
+                        "stars": 7442,
                         "topics": [
                           "chisel",
                           "microarchitecture",
@@ -303,10 +303,10 @@
                         "language": "TeX",
                         "license": "CC-BY-4.0",
                         "last_commit": "2026-11-29T09:44:49Z",
-                        "open_issues": 204,
+                        "open_issues": 205,
                         "owner": "riscv",
                         "repo": "riscv-isa-manual",
-                        "stars": 4906,
+                        "stars": 4907,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T02:11:51.893Z"
@@ -327,7 +327,7 @@
                         "open_issues": 86,
                         "owner": "YosysHQ",
                         "repo": "picorv32",
-                        "stars": 4401,
+                        "stars": 4400,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T02:11:51.893Z"
@@ -374,11 +374,11 @@
                         "id": 118652371,
                         "language": "Assembly",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-27T18:33:15Z",
-                        "open_issues": 358,
+                        "last_commit": "2026-12-01T07:57:40Z",
+                        "open_issues": 360,
                         "owner": "openhwfoundation",
                         "repo": "cva6",
-                        "stars": 3219,
+                        "stars": 3226,
                         "topics": [
                           "ariane",
                           "asic",
@@ -403,7 +403,7 @@
                         "id": 145329615,
                         "language": "Verilog",
                         "license": "BSD-3-Clause",
-                        "last_commit": "2026-11-23T14:28:34Z",
+                        "last_commit": "2026-11-30T01:44:41Z",
                         "open_issues": 5,
                         "owner": "darklife",
                         "repo": "darkriscv",
@@ -455,7 +455,7 @@
                         "open_issues": 42,
                         "owner": "riscv-mcu",
                         "repo": "e203_hbirdv2",
-                        "stars": 2001,
+                        "stars": 2003,
                         "topics": [
                           "china",
                           "core",
@@ -506,7 +506,7 @@
                         "id": 122994841,
                         "language": "SystemVerilog",
                         "license": "NOASSERTION",
-                        "last_commit": "2026-11-26T09:03:27Z",
+                        "last_commit": "2026-12-01T08:34:43Z",
                         "open_issues": 39,
                         "owner": "pulp-platform",
                         "repo": "pulp",
@@ -559,7 +559,7 @@
                         "open_issues": 89,
                         "owner": "jbush001",
                         "repo": "NyuziProcessor",
-                        "stars": 2239,
+                        "stars": 2245,
                         "topics": [
                           "fpga",
                           "gpu",
@@ -842,7 +842,7 @@
                     "open_issues": 3,
                     "owner": "LeiWang1999",
                     "repo": "FPGA",
-                    "stars": 5895,
+                    "stars": 5898,
                     "topics": [
                       "fpga",
                       "pynq",
@@ -913,11 +913,11 @@
                 "id": 16267,
                 "language": "Verilog",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T00:14:03Z",
-                "open_issues": 237,
+                "last_commit": "2026-11-30T05:17:56Z",
+                "open_issues": 246,
                 "owner": "steveicarus",
                 "repo": "iverilog",
-                "stars": 3764,
+                "stars": 3768,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:11:51.893Z"
@@ -934,11 +934,11 @@
                 "id": 218110222,
                 "language": "Verilog",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T00:36:05Z",
-                "open_issues": 282,
+                "last_commit": "2026-12-01T03:42:22Z",
+                "open_issues": 291,
                 "owner": "The-OpenROAD-Project",
                 "repo": "OpenROAD",
-                "stars": 3333,
+                "stars": 3342,
                 "topics": [
                   "cpp",
                   "def",
@@ -1028,7 +1028,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:19:55.494Z",
+    "last_updated": "2026-12-01T08:57:15.505Z",
     "original_repository_info": {
       "archived": false,
       "description": "The journey of designing an ASIC (application specific integrated circuit) is long and involves a number of major steps – moving from a concept to specification to tape-outs. Although the end product is typically quite small (measured in nanometers), this long journey is interesting and filled with many engineering challenges.",
@@ -1040,7 +1040,7 @@
       "open_issues": 0,
       "owner": "abdelazeem201",
       "repo": "ASIC-Design-Roadmap",
-      "stars": 591,
+      "stars": 593,
       "topics": [
         "awesome",
         "awesome-list",
